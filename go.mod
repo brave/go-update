@@ -3,10 +3,10 @@ module github.com/brave/go-update
 go 1.27.0
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.42.1
-	github.com/aws/aws-sdk-go-v2/config v1.32.30
-	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.20.52
-	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.60.1
+	github.com/aws/aws-sdk-go-v2 v1.51.5
+	github.com/aws/aws-sdk-go-v2/config v1.34.6
+	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.36
+	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.6
 	github.com/brave-intl/bat-go v0.1.0
 	github.com/getsentry/sentry-go v0.46.2
 	github.com/go-chi/chi/v5 v5.5.0
@@ -17,20 +17,20 @@ require (
 )
 
 require (
-	github.com/aws/aws-sdk-go-v2/credentials v1.19.29 // indirect
-	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.18.30 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.4.30 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.7.30 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/v4a v1.4.31 // indirect
-	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.35.1 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.13 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.12.7 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.13.30 // indirect
-	github.com/aws/aws-sdk-go-v2/service/signin v1.4.1 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sso v1.32.1 // indirect
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.37.1 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sts v1.44.1 // indirect
-	github.com/aws/smithy-go v1.27.3 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.6 // indirect
+	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.20 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.23 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.23 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.23 // indirect
+	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.6 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.34 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.23 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.23 // indirect
+	github.com/aws/aws-sdk-go-v2/service/signin v1.16.6 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sso v1.41.6 // indirect
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.6 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sts v1.57.6 // indirect
+	github.com/aws/smithy-go v1.33.1 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/certifi/gocertifi v0.0.0-20210507211836-431795d63e8d // indirect
 	github.com/cespare/xxhash/v2 v2.2.0 // indirect
